@@ -1,0 +1,24 @@
+:root {color-scheme:light; --ink:#24282c; --sub:#293b4b; --link:#175984; --edge:#e0e5e9; --wrap:1050px}
+*, *::before, *::after {box-sizing:border-box}
+body {margin:0; color:var(--ink); background:#fff; font: 1.05rem/1.65 Arial, Helvetica, sans-serif}
+.wrap {width:min(calc(100% - 3rem), var(--wrap)); margin-inline:auto}
+a {color:var(--link); text-underline-offset:.17em}
+a:focus-visible {outline:3px solid #396d9a; outline-offset:4px}
+.skip {position:absolute; left:1rem; top:0; transform:translateY(-120%); background:white; padding:.65rem; z-index:2}
+.skip:focus {transform:translateY(0)}
+.top {padding:1rem 0; border-bottom:1px solid var(--edge); font-size:1.04rem; font-weight:600}
+.top a {color:var(--ink); text-decoration:none}
+.banner {background:#f0f3f5; color:var(--sub); text-align:center; padding:clamp(2.4rem,8vw,6rem) 0}
+h1 {text-transform:uppercase; font-weight:500; font-size:clamp(1.9rem,5.5vw,3.55rem); line-height:1.13; letter-spacing:.08em}
+.content {padding:1.2rem 0 2.75rem}
+section {padding:1.7rem 0; border-bottom:1px solid var(--edge)}
+section:last-child {border-bottom:0}
+h2 {margin:0 0 .65rem; color:var(--sub); font-size:1.65rem; line-height:1.25; font-weight:500}
+p, ul {margin:0 0 .7rem}
+ul {padding-inline-start:1.3rem}
+section p:last-child, ul:last-child {margin-bottom:0}
+address {font-style:normal}
+.about {display:flex; align-items:flex-start; gap:clamp(1.25rem,5vw,3.25rem)}
+.image {margin:0; flex:0 0 32%; max-width:295px}
+.image img {display:block; width:100%; height:auto}
+@media (max-width:640px) {.wrap {width:calc(100% - 2rem)} .about {flex-direction:column} .image {width:min(72%, 245px)}}
