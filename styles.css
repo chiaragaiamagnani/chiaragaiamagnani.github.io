@@ -22,3 +22,7 @@ address {font-style:normal}
 .image {margin:0; flex:0 0 32%; max-width:295px}
 .image img {display:block; width:100%; height:auto}
 @media (max-width:640px) {.wrap {width:calc(100% - 2rem)} .about {flex-direction:column} .image {width:min(72%, 245px)}}
+
+.top-inner {display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.55rem 1.5rem}
+.top nav {display:flex; flex-wrap:wrap; gap:.45rem 1rem; font-size:.94rem; font-weight:400}
+.top nav a:hover,.top nav a[aria-current=page] {text-decoration:underline}
