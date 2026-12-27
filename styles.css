@@ -69,3 +69,64 @@ dialog::backdrop { background: #0008 }
   .portrait { max-width: 490px; justify-self: center; aspect-ratio: 1.02; }
   .home-copy { padding-top: 0; }
 }
+
+/* The desktop navigation is unchanged. */
+.mobile-menu-toggle { display: none; }
+
+@media (max-width: 700px) {
+  .top.menu-ready {
+    justify-content: space-between;
+    align-items: center;
+    gap: .75rem;
+    z-index: 1;
+  }
+  .top.menu-ready .mobile-menu-toggle {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: .3rem;
+    padding: 0;
+    background: transparent;
+    color: #fff;
+    cursor: pointer;
+  }
+  .mobile-menu-toggle:hover,
+  .mobile-menu-toggle[aria-expanded="true"] { background: rgb(0 0 0 / 24%); }
+  .mobile-menu-toggle svg { display: block; width: 27px; height: 27px; }
+  .top.menu-ready nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    right: .9rem;
+    width: min(15rem, calc(100vw - 1.8rem));
+    max-height: 65vh;
+    overflow-y: auto;
+    flex-direction: column;
+    align-items: stretch;
+    gap: .125rem;
+    padding: .375rem;
+    border-radius: .3rem;
+    background: #222b34;
+    box-shadow: 0 .45rem 1.25rem rgb(0 0 0 / 25%);
+  }
+  .top.menu-ready nav.is-open { display: flex; }
+  .top.menu-ready nav a,
+  .top.menu-ready nav .search-icon:not([hidden]) {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: .4rem .7rem;
+    border-radius: .2rem;
+    font-size: 1rem;
+    opacity: 1;
+    color: white;
+  }
+  .top.menu-ready nav a[aria-current="page"],
+  .top.menu-ready nav a:hover,
+  .top.menu-ready nav button:hover { background: rgb(255 255 255 / 14%); }
+  .top.menu-ready nav a:focus-visible,
+  .top.menu-ready nav button:focus-visible { outline-offset: -3px; }
+}
